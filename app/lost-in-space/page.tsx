@@ -27,31 +27,26 @@ const PROCESS_STEPS: ProcessStep[] = [
     image: '/lost-in-space/cover.jpg',
     objectFit: 'cover',
     title: '01. COVER ART',
-    text: 'The whole project started around the cover art. We then searched for fitting beats we already had and also produced a few tracks specifically for this space theme.',
   },
   {
     image: '/lost-in-space/backside-1.jpg',
     objectFit: 'cover',
     title: '02. PRODUCTION',
-    text: 'Most of the work was produced by Lars and me. We would mostly use electronic production techniques, but also recorded some live instruments and sounds to sample from time to time.',
   },
   {
     image: '/lost-in-space/backside-2.jpg',
     objectFit: 'cover',
     title: '03. COLLABORATE',
-    text: 'But because there were many other producers in this house, we often collaborated with them as well, which made the project really fun and diverse.',
   },
   {
     image: '/lost-in-space/backside-3.jpg',
     objectFit: 'cover',
     title: '04. RELEASE',
-    text: 'After we had a good amount of tracks together, we released the album on Spotify and other streaming platforms in order to reach more potential collaborators.',
   },
   {
     image: '/lost-in-space/backside-4.jpg',
     objectFit: 'cover',
     title: '05. OUTREACH TO ARTISTS',
-    text: 'We then reached out to various artists to collaborate on vocals for each track, but we only got about half of the tracks done before losing momentum on the project. Also COVID hit around that time, which made collaboration even harder.',
   },
 ];
 
@@ -239,7 +234,6 @@ export default function LostInSpacePage() {
                     </div>
                     <div className='flex-1 text-white'>
                       <span className='font-bold block text-[#e34c42]'>{step.title}</span>
-                      <span className='text-white/80 text-sm'>{step.text}</span>
                     </div>
                   </div>
                 );

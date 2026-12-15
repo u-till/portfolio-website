@@ -32,38 +32,32 @@ const PROCESS_STEPS: ProcessStep[] = [
     objectFit: 'contain',
     bg: '#ffffff',
     title: '01. IDEA & CONCEPT',
-    text: 'After identifying the transformer as the issue, I started to think about ways to improve the lamp beyond just repairing it.',
   },
   {
     image: '/retrofitted/lamp-schematic.jpg',
     objectFit: 'contain',
     bg: '#F8F3DD',
     title: '02. RESEARCH & DESIGN',
-    text: 'I drafted a schematic and shopping list with ChatGPT. I visualized the schematic using the Fritzing app and ordered parts from AliExpress.',
   },
   {
     image: '/retrofitted/lamp-process-13.jpg',
     objectFit: 'cover',
     title: '03. SALVAGE & UPGRADE',
-    text: 'Removed the old transformer and power cable. Built separate blocks: base with charging board and USB-C, middle with dimmer and batteries, top with new LED bulb. Modified some casing to fit.',
   },
   {
     image: '/retrofitted/lamp-process.jpg',
     objectFit: 'cover',
     title: '04. FINALIZE, TESTING AND ASSEMBLE',
-    text: 'Tested all voltages, battery charging and lamp function while disassembled. Then assembled everything back together.',
   },
   {
     image: '/retrofitted/lamp-process-12.jpg',
     objectFit: 'cover',
     title: '05. 3D CAPTURE',
-    text: 'Captured as 3D model using Polycam app with backdrop setup for optimal lighting.',
   },
   {
     image: '/retrofitted/lamp-process-11.jpg',
     objectFit: 'cover',
     title: '06. ENHANCE',
-    text: 'I then used Blender to crop, retouch, fix corners, texture spots and add a bottom plate.',
   },
 ];
 
@@ -383,11 +377,6 @@ export default function RetrofittedPage() {
                     </div>
                     <div className='flex-1'>
                       <span className={`font-bold block ${isActive ? 'lg:text-white' : ''}`}>{step.title}</span>
-                      <span
-                        className={`text-sm ${isActive ? 'lg:text-white/90 text-foreground/80' : 'text-foreground/80'}`}
-                      >
-                        {step.text}
-                      </span>
                     </div>
                   </div>
                 );

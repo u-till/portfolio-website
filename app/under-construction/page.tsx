@@ -15,37 +15,31 @@ const PROCESS_STEPS: ProcessStep[] = [
   {
     image: '/under-construction/korpus-process-0.jpg',
     title: '01. CONCEPT',
-    text: 'Conceptualized a mobile corpus to serve as a keyboard stand and storage unit to use the space in our living room more efficiently.',
     objectFit: 'contain',
   },
   {
     image: '/under-construction/korpus-process-1.jpg',
     title: '02. DESIGN',
-    text: 'Created the design in SketchUp with real measurements to calculate planks, screws and corner-brackets needed. Sized to fit RAKO boxes with ideal keyboard height.',
     objectFit: 'cover',
   },
   {
     image: '/under-construction/korpus-process-2.jpg',
     title: '03. SOURCE MATERIALS',
-    text: 'Workers from the construction site next door gave me planks they had cut to non-standard lengths.',
     objectFit: 'cover',
   },
   {
     image: '/under-construction/korpus-process-3.jpg',
     title: '04. BUILD',
-    text: 'Cut planks to the four lengths from SketchUp, then assembled using corner-brackets and wheels.',
     objectFit: 'cover',
   },
   {
     image: '/under-construction/korpus-process-4.jpg',
     title: '05. CAPTURE & EDIT',
-    text: 'Used a white backdrop and studio lights to capture 360° photos. Used Photoshop batch processing to adjust light temperature, crop, and remove backgrounds.',
     objectFit: 'cover',
   },
   {
     image: '/under-construction/korpus-process-5.jpg',
     title: '06. PUT TO USE',
-    text: 'Final setup: mobile keyboard stand on wheels with storage space.',
     objectFit: 'cover',
   },
 ];
@@ -197,11 +191,6 @@ export default function UnderConstructionPage() {
                     </div>
                     <div className='flex-1'>
                       <span className={`font-bold block ${isActive ? 'lg:text-white' : ''}`}>{step.title}</span>
-                      <span
-                        className={`text-sm ${isActive ? 'lg:text-white/90 text-foreground/80' : 'text-foreground/80'}`}
-                      >
-                        {step.text}
-                      </span>
                     </div>
                   </div>
                 );

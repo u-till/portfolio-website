@@ -16,7 +16,6 @@ export interface Tab {
 export interface ProcessStep {
   image: string;
   title: string;
-  text: string;
   objectFit?: 'cover' | 'contain';
   bg?: string;
 }

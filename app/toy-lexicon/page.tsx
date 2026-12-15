@@ -34,31 +34,26 @@ const PROCESS_STEPS: ProcessStep[] = [
     image: '/toy-lexicon/book-process-1.jpg',
     objectFit: 'cover',
     title: '01. COVER DESIGN',
-    text: 'Designed the cover first, experimenting with layouts and typography to set the tone. Defined a grid system for consistent layout throughout.',
   },
   {
     image: '/toy-lexicon/book-process-2.jpg',
     objectFit: 'cover',
     title: '02. RESEARCH AND CATALOGING',
-    text: 'Used reference books for inspiration. Created a JSON database of all kits with manufacturer, country and title for InDesign import. Found lots of missing data.',
   },
   {
     image: '/toy-lexicon/book-process-3.jpg',
     objectFit: 'cover',
     title: '03. CMS FOR CONTENT',
-    text: 'Built a custom CMS so my father and his friends could easily add, edit and organize content without technical knowledge.',
   },
   {
     image: '/toy-lexicon/book-process-4.jpg',
     objectFit: 'cover',
     title: '04. INDESIGN AUTOMATION',
-    text: 'Developed an InDesign ExtendScript to automatically layout content from JSON using labeled template fields. This enables quick generation of consistent layouts for refinement.',
   },
   {
     image: '/toy-lexicon/book-process-5.jpg',
     objectFit: 'cover',
     title: '05. ITERATE AND REFINE',
-    text: 'Continuous feedback loops with my father to adjust layouts, fix data issues, and improve the visual presentation until ready for print.',
   },
 ];
 
@@ -325,7 +320,6 @@ export default function ToyLexiconPage() {
                     </div>
                     <div className='flex-1'>
                       <span className='font-bold block'>{step.title}</span>
-                      <span className='text-foreground/80 text-sm'>{step.text}</span>
                     </div>
                   </div>
                 );

@@ -188,34 +188,29 @@ const PROCESS_STEPS: ProcessStep[] = [
     objectFit: 'contain',
     bg: '#ffffff',
     title: '01. BRAINSTORMING',
-    text: 'Wrote down everything that came to mind when thinking about traces. Looked up definition, origin and synonyms of the word to get more ideas.',
   },
   {
     image: '/traces/traces-process-1.jpg',
     objectFit: 'contain',
     bg: '#000000',
     title: '02. RESEARCH',
-    text: "Went out into the city to find traces and researched further into the topic to make sure I didn't miss any important angles during brainstorming. Collected all inspiration on a moodboard.",
   },
   {
     image: '/traces/traces-process-2.jpg',
     objectFit: 'contain',
     bg: '#ffffff',
     title: '03. CONCEPT',
-    text: 'I wanted to work with traces that have been removed or faded over time, so I came up with a concept that would allow me to work with traces in a creative way by reconstructing them.',
   },
   {
     image: '/traces/traces-process-3.jpg',
     objectFit: 'cover',
     bg: '#ffffff',
     title: '04. COLLECT AND RECONSTRUCT',
-    text: 'I went out into the city again to find more traces, giving me a diverse set of traces to work with. I then used Procreate and Photoshop to reconstruct the traces.',
   },
   {
     image: '/traces/traces-process-5.jpg',
     objectFit: 'cover',
     title: '05. INTERACTIVE MAP',
-    text: 'After I had all assets, I created an interactive map with Leaflet and used the EXIF data of the images to place them.',
   },
 ];
 
@@ -471,7 +466,6 @@ export default function TracePage() {
                     </div>
                     <div className='flex-1'>
                       <span className='font-bold block'>{step.title}</span>
-                      <span className='text-foreground/80 text-sm'>{step.text}</span>
                     </div>
                   </div>
                 );

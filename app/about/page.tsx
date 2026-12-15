@@ -111,6 +111,15 @@ export default function AboutPage() {
                   <a href='https://propulsion.academy' target='_blank' rel='noopener noreferrer' className='hover:text-foreground transition-colors'>Propulsion Academy</a>
                 </div>
               </div>
+              <div className='hidden md:block'></div>
+              <div className='text-muted-foreground md:text-right'>2026 - Present</div>
+              <div className='hidden md:block'></div>
+              <div className='md:col-span-2'>
+                <div className='font-semibold'>BA Interaction Design</div>
+                <div className='text-muted-foreground'>
+                  <a href='https://www.zhdk.ch' target='_blank' rel='noopener noreferrer' className='hover:text-foreground transition-colors'>ZHdK</a>
+                </div>
+              </div>
             </div>
           </motion.div>
         </div>

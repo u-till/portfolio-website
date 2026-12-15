@@ -32,32 +32,33 @@ const DOCK_ITEMS: DockItem[] = [
     icon: '/dayjob/icons/brookejackson-icon.png',
     url: 'https://brookejackson.ch',
   },
+  {
+    id: 'abicht',
+    label: 'abicht-gruppe.ch',
+    icon: '/dayjob/icons/abicht-gruppe-icon.png',
+    url: 'https://abicht-gruppe.ch',
+  },
 ];
 
 const PROCESS_STEPS: ProcessStep[] = [
   {
     title: '01. DISCOVERY',
-    text: 'First is the initial meeting to understand client needs, goals and target audience. There we define project scope and timeline.',
     image: '/dayjob/bg.jpg',
   },
   {
     title: '02. STRUCTURE & DESIGN',
-    text: 'Create sitemap, wireframes, design system and views in Figma. Tailor style and design language to client needs.',
     image: '/dayjob/screenshots/dayjob-process-design.png',
   },
   {
     title: '03. DEVELOP',
-    text: 'After the client signs off on the design, I build the website using open source technologies. Nowadays mostly with Claude Code and Agents.',
     image: '/dayjob/screenshots/dayjob-process-develop.png',
   },
   {
     title: '04. LAUNCH',
-    text: 'Fill content, test for speed, accessibility and SEO. Deploy to hosting and set up analytics. Train the client on content management.',
     image: '/dayjob/screenshots/brookejackson-screenshot.jpg',
   },
   {
     title: '05. MAINTAIN & OPTIMIZE',
-    text: 'Ongoing support, updates and improvements. Monitor search engine performance and security.',
     image: '/dayjob/screenshots/dayjob-process-optimize.png',
   },
 ];
@@ -214,6 +215,11 @@ export default function DayjobPage() {
                 </div>
 
                 <div className='hidden md:block'></div>
+                <div className='font-bold md:text-right'>abicht-gruppe.ch</div>
+                <div className='hidden md:block'></div>
+                <div className='md:col-span-2'>Design & Development: Till Solenthaler</div>
+
+                <div className='hidden md:block'></div>
                 <div className='font-bold md:text-right'>AI Declaration</div>
                 <div className='hidden md:block'></div>
                 <div className='md:col-span-2'>Claude Code, Google Nano Banana and Veo for recent projects</div>
@@ -244,11 +250,6 @@ export default function DayjobPage() {
                     </div>
                     <div className='flex-1'>
                       <span className={`font-bold block ${isActive ? 'lg:text-white' : ''}`}>{step.title}</span>
-                      <span
-                        className={`text-sm ${isActive ? 'lg:text-white/90 text-foreground/80' : 'text-foreground/80'}`}
-                      >
-                        {step.text}
-                      </span>
                     </div>
                   </div>
                 );

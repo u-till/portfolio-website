@@ -218,27 +218,22 @@ const PHOTOS: SaudadePhoto[] = [
 const PROCESS_STEPS: ProcessStep[] = [
   {
     title: '01. GO SOMEWHERE',
-    text: 'It does not really matter where. There are good subjects to take pictures of everywhere.',
     image: '/saudade/process-1.jpg',
   },
   {
     title: '02. BRING THE CAMERA',
-    text: 'Most important is to always bring the camera everywhere you go. This is why I prefer point-and-shoot cameras.',
     image: '/saudade/process-2.jpg',
   },
   {
     title: '03. WALK AROUND FOR HOURS',
-    text: 'My favorite way of exploring a new place is by just walking around for hours. Whenever something catches my attention, I take a photo.',
     image: '/saudade/process-3.jpg',
   },
   {
     title: '04. DROP OFF FILM',
-    text: 'After filling a few films or upon returning home, I drop them off at a local lab for development.',
     image: '/saudade/process-4.jpg',
   },
   {
     title: '05. DOWNLOAD AND ARCHIVE',
-    text: 'And then the exciting part: downloading the scans and going through them. I mark the best ones and archive them on my NAS.',
     image: '/saudade/process-5.jpg',
   },
 ];
@@ -540,9 +535,6 @@ export default function SaudadePage() {
                     <div className='flex-1'>
                       <span className={`font-bold block ${isActive ? 'lg:text-white text-white/80' : 'text-white/80'}`}>
                         {step.title}
-                      </span>
-                      <span className={`text-sm ${isActive ? 'lg:text-white/90 text-white/60' : 'text-white/60'}`}>
-                        {step.text}
                       </span>
                     </div>
                   </div>

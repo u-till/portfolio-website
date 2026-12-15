@@ -26,37 +26,31 @@ const PROCESS_STEPS: ProcessStep[] = [
     image: '/amped-up/speaker-schematic.jpg',
     objectFit: 'contain',
     title: '01. RESEARCH & DESIGN',
-    text: 'Julian led this phase due to his speaker expertise. We chose digital amps for DSP functionality, fitted into the left enclosure with separate boards for mids/highs and lows.',
   },
   {
     image: '/amped-up/speaker-process-9.jpg',
     objectFit: 'contain',
     title: '02. REMOVE OLD AMPS',
-    text: 'Removed old analogue amplifiers. Screenshot of the manual shown as reference since I have no photo of the old amps.',
   },
   {
     image: '/amped-up/speaker-process-10.jpg',
     objectFit: 'cover',
     title: '03. TEST CIRCUIT & BUILD ENCLOSURE',
-    text: 'Created a backplate with a power connector, switch, aux input and speaker terminals for the second speaker. Mounted components onto the backplate and wired everything up.',
   },
   {
     image: '/amped-up/speaker-8.jpg',
     objectFit: 'cover',
     title: '04. MOUNT BACKPLATE',
-    text: 'Mounted the backplates to the speakers. The first one with the Amps and DSP board went onto the left speaker, the second one with only cable terminals went onto the right speaker.',
   },
   {
     image: '/amped-up/speaker-9.jpg',
     objectFit: 'cover',
     title: '05. CONNECT AND TEST',
-    text: 'Connected everything and tested functionality. Bluetooth worked and EQ settings could be adjusted via DSP software.',
   },
   {
     image: '/amped-up/speaker-process-12.jpg',
     objectFit: 'cover',
     title: '06. CAPTURE IMAGES',
-    text: 'Used backdrop setup with studio lights to create portfolio images.',
   },
 ];
 
@@ -344,7 +338,6 @@ export default function AmpedUpPage() {
                     </div>
                     <div className='flex-1'>
                       <span className='font-bold block'>{step.title}</span>
-                      <span className='text-foreground/80 text-sm'>{step.text}</span>
                     </div>
                   </div>
                 );
