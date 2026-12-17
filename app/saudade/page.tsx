@@ -373,15 +373,12 @@ export default function SaudadePage() {
         </div>
 
         {/* Globe Panel - Bottom Right */}
-        <motion.div
-          className={`absolute right-4 md:right-8 bottom-8 rounded-xl border border-white/20 bg-black/40 backdrop-blur-md overflow-hidden pointer-events-auto w-[min(9rem,calc(100vw-15.5rem))] aspect-square lg:w-48 z-20 ${
-            isGlobeExpanded ? 'z-30' : ''
+        <div
+          className={`absolute right-4 md:right-8 bottom-8 rounded-xl border border-white/20 bg-black/40 backdrop-blur-md overflow-hidden pointer-events-auto transition-[width,height] duration-400 ease-[ease-in-out] ${
+            isGlobeExpanded
+              ? 'size-[min(calc(100vw-2rem),32rem)] z-30'
+              : 'size-[min(9rem,calc(100vw-15.5rem))] lg:size-48 z-20'
           }`}
-          animate={{
-            width: isGlobeExpanded ? 'min(calc(100vw - 2rem), 512px)' : undefined,
-            height: isGlobeExpanded ? 'min(calc(100vw - 2rem), 512px)' : undefined,
-          }}
-          transition={{ duration: 0.4, ease: 'easeInOut' }}
         >
           <button
             onClick={() => setIsGlobeExpanded(!isGlobeExpanded)}
@@ -423,7 +420,7 @@ export default function SaudadePage() {
               </motion.div>
             )}
           </AnimatePresence>
-        </motion.div>
+        </div>
       </div>
 
       {/* Info Content - Vertical 5-Column Layout */}
