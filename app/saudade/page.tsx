@@ -303,11 +303,11 @@ export default function SaudadePage() {
     <section>
       {/* First View: Gallery */}
       <div className='h-screen relative overflow-hidden flex flex-col items-center bg-neutral-900'>
-        {/* Title - Above globe on mobile, bottom left on desktop */}
+        {/* Title - Bottom Left */}
         <div
           className={`absolute bottom-8 left-4 md:left-8 pointer-events-none z-10 transition-opacity duration-300 ${
             PHOTOS[activeIndex]?.hideTitle ? 'lg:opacity-0' : ''
-          }`}
+          } ${isGlobeExpanded ? 'max-lg:opacity-0' : ''}`}
         >
           <h1
             className={`text-[clamp(1.75rem,8vh,3rem)] md:text-[clamp(1.75rem,8vh,8rem)] font-bold text-white [text-box-trim:trim-end] [text-box-edge:cap_alphabetic] leading-none ${courierPrime.className}`}
@@ -374,7 +374,7 @@ export default function SaudadePage() {
 
         {/* Globe Panel - Bottom Right */}
         <motion.div
-          className={`absolute left-4 md:left-auto md:right-8 bottom-24 md:bottom-8 rounded-xl border border-white/20 bg-black/40 backdrop-blur-md overflow-hidden pointer-events-auto w-36 h-36 lg:w-48 lg:h-48 z-20 ${
+          className={`absolute right-4 md:right-8 bottom-8 rounded-xl border border-white/20 bg-black/40 backdrop-blur-md overflow-hidden pointer-events-auto w-[min(9rem,calc(100vw-15.5rem))] aspect-square lg:w-48 z-20 ${
             isGlobeExpanded ? 'z-30' : ''
           }`}
           animate={{
